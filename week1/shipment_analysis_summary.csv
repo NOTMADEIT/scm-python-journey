@@ -1,0 +1,7 @@
+Metric,Value
+total_shipments,200.0
+total_cost_usd,366149.16
+avg_lead_time,7.58
+late_rate,56.5
+p99_lead_time,15.0
+critical_delay_rate,31.0

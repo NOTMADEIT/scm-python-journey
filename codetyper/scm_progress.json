@@ -1,0 +1,35 @@
+{
+    "completed": [],
+    "stats": {
+        "total_solved": 0,
+        "accuracy_by_level": {
+            "1. Cơ bản": {
+                "solved": 0,
+                "correct": 0
+            },
+            "2. Dự báo & lập kế hoạch nhu cầu": {
+                "solved": 0,
+                "correct": 0
+            },
+            "3. Quản lý kho & tồn kho": {
+                "solved": 0,
+                "correct": 0
+            },
+            "4. Vận tải & phân phối": {
+                "solved": 0,
+                "correct": 0
+            },
+            "5. Mua sắm & nhà cung cấp": {
+                "solved": 0,
+                "correct": 0
+            },
+            "6. Tối ưu hóa nâng cao (LP/MILP)": {
+                "solved": 0,
+                "correct": 0
+            }
+        },
+        "current_level": 1,
+        "total_time_spent": 0,
+        "last_activity": "2026-05-12T23:53:06.366680"
+    }
+}
