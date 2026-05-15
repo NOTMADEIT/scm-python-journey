@@ -1,0 +1,46 @@
+{
+    "total_shipments": 100,
+    "total_cost_usd": 182160.47,
+    "late_rate_percent": 60.0,
+    "stats_by_level": {
+        "Minor": {
+            "count": 17,
+            "total_cost": 31504.119999999995
+        },
+        "Serious": {
+            "count": 23,
+            "total_cost": 41946.13000000001
+        },
+        "Early": {
+            "count": 23,
+            "total_cost": 44197.79
+        },
+        "Critical": {
+            "count": 37,
+            "total_cost": 64512.43000000001
+        }
+    },
+    "top_5_expensive_routes": [
+        [
+            "HP -> HAN",
+            27624.960000000003
+        ],
+        [
+            "HAN -> CT",
+            17488.29
+        ],
+        [
+            "HP -> SGN",
+            16157.590000000002
+        ],
+        [
+            "HP -> HP",
+            15149.46
+        ],
+        [
+            "SGN -> HAN",
+            13859.140000000001
+        ]
+    ],
+    "summary": "100 shipments | $182,160.47 | 60.0% late"
+}
